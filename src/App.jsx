@@ -9,7 +9,8 @@ const App = () => {
    <center><img src="https://media2.giphy.com/media/gtakVlnStZUbe/giphy.gif"></img>
    </center> 
 <h1><center>this is the counter = {a}</center></h1>  
-<center><button onClick={() => setA(a + 1)}>Click Me</button></center>
+<center><button onClick={() => setA(a + 1)}>Increase</button></center>
+<br></br><center><button onClick={() => setA(a - 1)}>Decrease</button></center>
     </div>
   )
 }
